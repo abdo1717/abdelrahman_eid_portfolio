@@ -1,0 +1,286 @@
+.pf-site{--pf-gold:#e8b76d;background:#161716;color:#f6f2e9;border-radius:12px;margin:26px 0;font-family:Arial,sans-serif;overflow:clip}.pf-site *{box-sizing:border-box}.pf-site a{color:inherit}.pf-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 28px;border-bottom:1px solid #ffffff22;gap:18px}.pf-mark{font-size:32px;font-weight:700;text-decoration:none;line-height:1}.pf-mark span{color:var(--pf-gold)}.pf-nav>div{display:flex;gap:24px}.pf-nav>div a{font-size:13px;text-decoration:none;min-height:44px;display:flex;align-items:center;color:#c2c7bd}.pf-nav>div a[aria-current=page]{color:var(--pf-gold);box-shadow:0 1px 0 var(--pf-gold)}.pf-body{padding:0 32px}.pf-hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:40px;align-items:center;padding:56px 0}.pf-eyebrow{color:var(--pf-gold);font-size:10px;letter-spacing:1.6px;line-height:1.7;margin:0 0 18px}.pf-hero h1{font-size:clamp(40px,6vw,70px);font-weight:500;letter-spacing:-2.5px;line-height:1.03;color:#f6f2e9;margin:0 0 24px}.pf-hero h1 span{color:var(--pf-gold)}.pf-intro{font-size:16px;line-height:1.8;color:#c2c7bd;max-width:470px;margin:0 0 26px}.pf-hero figure{margin:0;min-width:0}.pf-hero figure img{width:100%;height:290px;object-fit:cover;object-position:50% 35%;border-radius:110px 110px 8px 8px}.pf-hero figcaption{font-size:10px;line-height:1.6;color:#adb1a7;margin-top:10px;text-align:center}.pf-actions{display:flex;flex-wrap:wrap;gap:12px}.pf-button{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;background:var(--pf-gold);border:1px solid var(--pf-gold);border-radius:4px;color:#171915!important;padding:13px 18px;min-height:48px;font-size:13px;font-weight:600;text-decoration:none}.pf-outline{color:var(--pf-gold)!important;background:transparent}.pf-foundation{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:25px 0;border-block:1px solid #ffffff22}.pf-foundation>p{font-size:14px;margin:0;line-height:1.7;max-width:260px}.pf-foundation>div{display:flex;gap:20px;flex-wrap:wrap;font-size:11px;color:#b8bdaf}.pf-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:42px 0 22px}.pf-section-heading h2{font-size:27px;letter-spacing:-.8px;font-weight:500;margin:0;color:#f6f2e9}.pf-section-heading>span{font-size:9px;color:#b4bba9;letter-spacing:1px}.pf-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}.pf-project{border:1px solid #44493e;background:#20231e;border-radius:8px;overflow:hidden}.pf-cover{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:contain}.pf-project-body{padding:24px}.pf-project-body>.pf-eyebrow{font-size:9px;margin-bottom:10px}.pf-project h3{font-weight:500;color:#f6f2e9;font-size:26px;letter-spacing:-.7px;line-height:1.15;margin:0 0 14px}.pf-project-body>p:not(.pf-eyebrow){font-size:14px;line-height:1.8;color:#c1c7b7;margin:0 0 18px}.pf-tags{list-style:none;display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:0 0 20px}.pf-tags li{border:1px solid #51594a;padding:4px 8px;border-radius:3px;font-size:10px;line-height:1.6;color:#cad0bf}.pf-project details{border-top:1px solid #ffffff22}.pf-project summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:50px;font-size:12px;color:var(--pf-gold);list-style:none}.pf-project summary::-webkit-details-marker{display:none}.pf-project details[open] summary span{transform:rotate(45deg)}.pf-details{font-size:13px;line-height:1.8;color:#c3cbbb}.pf-details h4{font-size:12px;color:#f5f0e4;margin:12px 0 6px}.pf-details p{margin:0 0 16px}.pf-details .pf-caveat{font-size:12px;border-inline-start:2px solid var(--pf-gold);padding-inline-start:12px;color:#d8c5a5}.pf-about{display:grid;grid-template-columns:1fr 1.3fr;gap:45px;border-block:1px solid #ffffff22;margin:48px 0 0;padding:40px 0}.pf-about h2{font-size:34px;line-height:1.15;letter-spacing:-1px;margin:0;font-weight:500;color:#f5f0e4}.pf-about>div>p:not(.pf-eyebrow){font-size:14px;color:#c1c7b7;line-height:1.9;margin:0 0 16px}.pf-about>div>p.pf-muted{color:#a8b09e;font-size:12px}.pf-downloads{padding:40px 0}.pf-downloads h2{color:#f5f0e4;font-weight:500;font-size:28px;line-height:1.2;letter-spacing:-.7px;margin:0 0 12px}.pf-downloads p{font-size:14px;line-height:1.8;color:#c1c7b7;margin:0 0 22px}.pf-footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #ffffff22;padding:24px 0;color:#afb6a6;font-size:11px;line-height:1.8}.pf-footer a{text-decoration:none}.pf-site a:focus-visible,.pf-site summary:focus-visible{outline:2px solid var(--pf-gold);outline-offset:5px}.pf-site a:hover,.pf-site summary:hover{text-decoration:underline;text-underline-offset:4px}@media(max-width:767px){.pf-nav{padding:20px}.pf-nav>div{gap:20px}.pf-body{padding:0 20px}.pf-hero{grid-template-columns:1fr;gap:28px;padding:36px 0}.pf-hero>figure{grid-row:1;width:124px;justify-self:start}.pf-hero figure img{height:160px;border-radius:70px 70px 5px 5px}.pf-hero figcaption{font-size:9px}.pf-hero h1{font-size:46px;letter-spacing:-1.8px}.pf-intro{font-size:14px}.pf-eyebrow{font-size:9px}.pf-foundation{display:block}.pf-foundation>p{max-width:none;margin-bottom:18px}.pf-foundation>div{gap:12px}.pf-section-heading{align-items:start;flex-direction:column;gap:10px;padding-top:34px}.pf-projects{grid-template-columns:1fr;gap:22px}.pf-project-body{padding:20px}.pf-about{grid-template-columns:1fr;gap:25px;padding:32px 0;margin-top:36px}.pf-downloads h2{font-size:26px}.pf-downloads .pf-button{width:100%}.pf-nav>div a{font-size:12px}.pf-mark{font-size:28px}.pf-actions .pf-button{font-size:12px;padding:12px 14px}.pf-footer{font-size:10px}}
+
+.pf-project-body>p.pf-cover-note{font-size:11px;line-height:1.8;color:#d4c1a2;border-inline-start:2px solid #a1855c;padding-inline-start:10px;margin:0 0 18px}
+
+.pf-skills{padding-top:10px}.pf-skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.pf-skill-grid article{padding:22px 0;border-top:1px solid #ffffff22}.pf-skill-grid h3{font-size:20px;line-height:1.3;font-weight:500;color:#f6f2e9;margin:12px 0}.pf-skill-grid p{font-size:13px;line-height:1.9;color:#c1c7b7;margin:0 0 14px}.pf-skill-grid small{display:block;font-size:11px;line-height:1.8;color:#b2b9a7}.pf-background{border-bottom:1px solid #ffffff22;padding-bottom:30px}.pf-background-item{display:flex;gap:22px;border-top:1px solid #ffffff22;padding:22px 0}.pf-background-item>span{font-size:11px;color:#c0a373;padding-top:4px}.pf-background-item h3{font-size:19px;line-height:1.5;font-weight:500;margin:0 0 6px;color:#f6f2e9}.pf-background-item p{font-size:14px;line-height:1.8;color:#c1c7b7;margin:0}.pf-background-note{font-size:12px;line-height:1.9;color:#b2b9a7;margin:0}.pf-site .pf-skills .pf-section-heading{padding-top:42px}
+@media(max-width:767px){.pf-hero{gap:30px;padding-top:30px}.pf-hero>figure{width:min(100%,248px);justify-self:center}.pf-hero figure img{height:310px;border-radius:130px 130px 8px 8px;object-position:50% 33%}.pf-hero figcaption{font-size:10px;margin-top:12px}.pf-hero h1{font-size:46px}.pf-hero .pf-eyebrow{font-size:9px;letter-spacing:1.4px}.pf-skill-grid{grid-template-columns:1fr;gap:0}.pf-skill-grid article{padding:22px 0}.pf-skill-grid h3{font-size:22px}.pf-skill-grid p{font-size:14px}.pf-skill-grid small{font-size:12px}.pf-background-item{gap:18px}.pf-site .pf-skills .pf-section-heading{padding-top:34px}}
+@media(max-width:349px){.pf-hero>figure{width:min(100%,210px)}.pf-hero figure img{height:270px}.pf-hero h1{font-size:42px}}
+
+.pf-project-links{display:flex;flex-wrap:wrap;gap:4px 20px;margin:-6px 0 20px;padding:0}
+.pf-project-links a{color:var(--pf-gold);font-size:12px;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.pf-contact{padding:40px 0;border-top:1px solid #ffffff22}
+.pf-contact .pf-section-heading{padding-top:0}
+.pf-contact-intro{font-size:14px;line-height:1.8;color:#c1c7b7;margin:0 0 22px;max-width:480px}
+@media(max-width:767px){.pf-contact .pf-button{width:100%}.pf-contact-intro{font-size:13px}}
+
+.pf-case{border-top:1px solid #ffffff22;margin-top:10px;padding-bottom:14px}
+.pf-case .pf-section-heading{padding-top:42px}
+.pf-case-lede{font-size:15px;line-height:1.8;color:#c2c7bd;max-width:560px;margin:0 0 26px}
+.pf-case-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pf-case-photos figure{margin:0;border:1px solid #44493e;border-radius:6px;overflow:hidden;background:#20231e}
+.pf-case-photos img{display:block;width:100%;height:auto}
+.pf-case-photos figcaption{font-size:10px;line-height:1.6;color:#adb1a7;padding:9px 11px}
+.pf-case-credit{font-size:10px;line-height:1.7;color:#8f9688;margin:10px 0 0}
+.pf-case-block{padding:24px 0;border-top:1px solid #ffffff22}
+.pf-case-block h3{font-size:19px;font-weight:500;color:#f6f2e9;margin:0 0 12px;letter-spacing:-.4px}
+.pf-case-block>p{font-size:14px;line-height:1.9;color:#c1c7b7;margin:0 0 14px;max-width:660px}
+.pf-case-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.pf-case-list{list-style:none;margin:0;padding:0}
+.pf-case-list li{display:flex;gap:18px;padding:14px 0;border-top:1px solid #ffffff14}
+.pf-case-list li>span{font-size:11px;color:#c0a373;padding-top:3px;flex:none}
+.pf-case-list h4{font-size:14px;font-weight:600;color:#f5f0e4;margin:0 0 6px}
+.pf-case-list p{font-size:13px;line-height:1.8;color:#c1c7b7;margin:0}
+.pf-case .pf-caveat{font-size:12px;line-height:1.8;border-inline-start:2px solid var(--pf-gold);padding-inline-start:12px;color:#d8c5a5;margin:0}
+@media(max-width:767px){.pf-case .pf-section-heading{padding-top:34px}.pf-case-photos{grid-template-columns:1fr;gap:16px}.pf-case-cols{grid-template-columns:1fr;gap:0}.pf-case-lede{font-size:14px}}
+
+/* Subtle motion (29 Nov): JS-driven scroll reveals, hover lift, route re-reveal. No keyframe entrance animations, so static renders and no-JS states stay fully visible. Honors prefers-reduced-motion. */
+.pf-reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.pf-reveal.pf-in{opacity:1;transform:none}
+.pf-hero [data-hero].pf-in{transition-delay:0s}
+.pf-projects .pf-project:nth-child(2){transition-delay:.05s}
+.pf-projects .pf-project:nth-child(3){transition-delay:.1s}
+.pf-projects .pf-project:nth-child(4){transition-delay:.15s}
+.pf-projects .pf-project:nth-child(5){transition-delay:.2s}
+.pf-case-photos figure:nth-child(2){transition-delay:.06s}
+.pf-case-photos figure:nth-child(3){transition-delay:.12s}
+.pf-projects .pf-project.pf-in,.pf-case-photos figure.pf-in{transition-delay:0s}
+.pf-project{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.pf-project:hover{transform:translateY(-4px);border-color:#5c6350;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.pf-site a.pf-button{transition:transform .2s ease,box-shadow .2s ease}
+.pf-site a.pf-button:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.3);text-decoration:none}
+.pf-hero figure img{transition:transform .9s ease}
+.pf-hero figure:hover img{transform:scale(1.03)}
+.pf-project summary span{transition:transform .25s ease;display:inline-block}
+.pf-site .pf-nav a{transition:color .2s ease}
+/* Hero typewriter line (2 Dec): small rotating role line under the headline, plus a staggered fade-up of the hero pieces (badge, eyebrow, headline, type line, intro, actions, portrait). Reduced motion shows the roles as a static line and keeps content fully visible. */
+.pf-typer{font-size:13px;font-weight:600;letter-spacing:.4px;color:var(--pf-gold);min-height:22px;margin:-12px 0 22px}
+.pf-caret{display:inline-block;width:2px;height:1em;background:var(--pf-gold);margin-inline-start:3px;vertical-align:-2px;animation:pf-blink 1.05s steps(1) infinite}
+@keyframes pf-blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@media(max-width:767px){.pf-typer{font-size:12px;margin:-10px 0 18px}}
+@media (prefers-reduced-motion:reduce){.pf-caret{animation:none}}
+@media (prefers-reduced-motion:reduce){
+.pf-reveal,.pf-reveal.pf-in{opacity:1;transform:none;transition:none}
+.pf-project,.pf-site a.pf-button,.pf-hero figure img,.pf-project summary span,.pf-site .pf-nav a{transition:none}
+.pf-project:hover,.pf-site a.pf-button:hover,.pf-hero figure:hover img{transform:none;box-shadow:none}
+}
+
+/* Work note (30 Nov): points at the disclosures, including the ContentForge case study inside its project. */
+.pf-work-note{font-size:12px;line-height:1.8;color:#b2b9a7;margin:-6px 0 20px;max-width:520px}
+
+/* Services (30 Nov): four offers, each tied to a project on the page. */
+.pf-services{padding-top:10px}
+.pf-services-intro{font-size:14px;line-height:1.85;color:#c1c7b7;margin:-4px 0 22px;max-width:520px}
+.pf-services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}
+.pf-services-grid article{padding:22px 0;border-top:1px solid #ffffff22}
+.pf-services-grid article>span{font-size:11px;color:#c0a373;letter-spacing:1px}
+.pf-services-grid h3{font-size:20px;line-height:1.3;font-weight:500;color:#f6f2e9;margin:10px 0 10px}
+.pf-services-grid p{font-size:13px;line-height:1.9;color:#c1c7b7;margin:0 0 12px}
+.pf-services-grid small{display:block;font-size:11px;line-height:1.8;color:#b2b9a7}
+.pf-services-note{font-size:12px;line-height:1.9;color:#b2b9a7;margin:22px 0 0}
+.pf-services-note a{color:var(--pf-gold);text-decoration:none}
+.pf-services-note a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:767px){.pf-services-grid{grid-template-columns:1fr;gap:0}.pf-services-grid h3{font-size:22px}.pf-services-intro{font-size:13px}}
+
+/* ContentForge case study inside its project disclosure: one column at card width, so the captures stay readable. */
+.pf-case-inside{border-top:1px solid #ffffff22;margin-top:4px;padding-top:4px}
+.pf-case-inside .pf-case-lede{font-size:13px;line-height:1.85;margin:14px 0 18px}
+.pf-case-inside .pf-case-photos{grid-template-columns:1fr;gap:12px}
+.pf-case-inside .pf-case-photos figcaption{font-size:10px;padding:8px 10px}
+.pf-case-inside .pf-case-credit{font-size:10px;margin:8px 0 0}
+.pf-case-inside .pf-case-block{padding:18px 0}
+.pf-case-inside .pf-case-block h3{font-size:16px;margin:0 0 10px}
+.pf-case-inside .pf-case-block>p{font-size:13px;line-height:1.85;margin:0 0 12px}
+.pf-case-inside .pf-case-cols{grid-template-columns:1fr;gap:0}
+.pf-case-inside .pf-case-list h4{font-size:13px}
+.pf-case-inside .pf-case-list p{font-size:12px;line-height:1.8}
+.pf-case-inside .pf-eyebrow{font-size:9px;letter-spacing:1.4px;margin:16px 0 8px}
+.pf-case-inside .pf-caveat{font-size:11px;line-height:1.8;margin-top:14px}
+.pf-case-inside h4{font-size:12px}
+.pf-case-inside>p{font-size:13px;line-height:1.85}
+@media(max-width:767px){.pf-case-inside .pf-case-block{padding:16px 0}.pf-case-inside .pf-case-photos{gap:10px}}
+
+/* Opened project (2 Dec, user note in Telegram 48868402): on wide screens an open card spans the full row with its cover beside the text, so the open details never stretch a shared grid row and leave a tall empty gap under the neighbouring card. Closed cards stay brief and uniform. */
+@media(min-width:768px){
+.pf-projects .pf-project:has(details[open]){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+.pf-projects .pf-project:has(details[open]) .pf-cover{aspect-ratio:1.6;height:auto;align-self:start}
+.pf-projects .pf-project:has(details[open]) .pf-case-inside .pf-case-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Close link at the end of opened details (2 Dec, user request via main): a quiet text link, not a button. */
+.pf-site .pf-close{margin:4px 0 18px;font-size:12px}
+.pf-site .pf-close a{color:var(--pf-gold);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding-right:12px}
+.pf-site .pf-close a:hover{text-decoration:underline;text-underline-offset:4px}
+.pf-project{scroll-margin-top:12px}
+
+/* Redesign pass (2 Dec, user feedback with reference screenshots): richer nav, wider margins, compact cards, services graph, final CTA panel. */
+
+/* Nav: section anchors + route links + route-aware Download CV button. */
+.pf-nav-sections{display:flex;gap:22px}
+.pf-nav-sections a{font-size:12px;text-decoration:none;color:#c2c7bd;min-height:44px;display:flex;align-items:center}
+.pf-nav-side{display:flex;gap:20px;align-items:center}
+.pf-nav-side a{font-size:12px;text-decoration:none;min-height:44px;display:flex;align-items:center;color:#c2c7bd}
+.pf-nav-side a[aria-current=page]{color:var(--pf-gold);box-shadow:0 1px 0 var(--pf-gold)}
+.pf-site a.pf-nav-cv{background:var(--pf-gold);color:#171915!important;border-radius:5px;padding:0 16px;font-weight:600;min-height:40px;font-size:12px}
+.pf-site a.pf-nav-cv:hover{text-decoration:none;filter:brightness(1.06)}
+@media(min-width:1024px){.pf-nav{padding:22px 64px}.pf-body{padding:0 64px}.pf-hero{padding:68px 0}}
+@media(min-width:768px) and (max-width:1023px){.pf-nav{padding:22px 40px}.pf-body{padding:0 40px}}
+@media(max-width:900px){.pf-nav-sections{display:none}}
+@media(max-width:767px){.pf-nav{padding:14px 20px}.pf-body{padding:0 20px}.pf-nav-side{gap:14px}.pf-nav-side a{min-height:40px;font-size:11px}.pf-site a.pf-nav-cv{padding:0 10px;min-height:36px}}
+.pf-site section[id]{scroll-margin-top:70px}
+
+/* Hero: availability pill. */
+.pf-avail{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff2e;border-radius:999px;padding:6px 13px;font-size:10px;letter-spacing:1.4px;color:#d8dcc9;margin:0 0 22px}
+.pf-avail span{width:7px;height:7px;border-radius:50%;background:#7fd08a;box-shadow:0 0 0 3px #7fd08a26}
+
+/* Compact project cards: three-up on wide screens, status badge on the cover, button-style disclosure. */
+@media(min-width:1100px){.pf-projects{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}}
+@media(min-width:1100px){.pf-project h3{font-size:20px;margin:0 0 10px}.pf-project-body{padding:18px}.pf-project-body>p:not(.pf-eyebrow){font-size:13px;margin:0 0 14px}.pf-project-body>p.pf-cover-note{font-size:10.5px;margin:0 0 14px}}
+.pf-cover-wrap{position:relative}
+.pf-badge{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:7px;background:rgba(22,23,22,.78);border:1px solid #ffffff2e;border-radius:999px;padding:5px 11px;font-size:10px;letter-spacing:.8px;color:#f0ede2}
+.pf-badge i{width:7px;height:7px;border-radius:50%;background:#9aa391}
+.pf-badge-live i{background:#7fd08a}
+.pf-badge-progress i{background:#e8b76d}
+.pf-badge-design i{background:#9db8e8}
+.pf-project details{border-top:none;margin-top:2px}
+.pf-project summary{border:1px solid rgba(232,183,109,.32);background:rgba(232,183,109,.07);border-radius:6px;padding:12px 14px;min-height:48px;font-size:12.5px;font-weight:600;transition:background .2s ease,border-color .2s ease}
+.pf-project summary:hover{background:rgba(232,183,109,.13);border-color:rgba(232,183,109,.55);text-decoration:none}
+.pf-project details[open] summary{margin-bottom:14px}
+.pf-project details[open] summary span{transform:rotate(90deg)}
+@media(min-width:768px){.pf-projects .pf-project:has(details[open]) .pf-cover-wrap{align-self:start}}
+
+/* Services: pipeline, see end of file. */
+/* Final CTA: eye-catching gold panel. */
+.pf-contact{padding:44px 0 12px;border-top:none}
+.pf-cta-panel{background:linear-gradient(135deg,#f2c782 0%,#e8b76d 48%,#d9a257 100%);border-radius:22px;padding:54px 40px;text-align:center}
+.pf-cta-eyebrow{font-size:10px;letter-spacing:2.2px;font-weight:700;color:#6b5527;margin:0 0 16px}
+.pf-cta-panel h2{font-size:clamp(28px,4.2vw,44px);letter-spacing:-1.2px;line-height:1.08;font-weight:600;color:#171915;margin:0 0 16px}
+.pf-cta-panel>p:not(.pf-cta-eyebrow):not(.pf-cta-links){font-size:14px;line-height:1.85;color:#43371f;max-width:520px;margin:0 auto 26px}
+.pf-cta-panel .pf-actions{justify-content:center}
+.pf-site a.pf-cta-button{display:inline-flex;align-items:center;gap:14px;background:#171915;color:#f6f2e9!important;border-radius:6px;padding:14px 24px;min-height:50px;font-size:14px;font-weight:600;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.pf-site a.pf-cta-button:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(23,25,21,.35);text-decoration:none}
+.pf-cta-links{display:flex;justify-content:center;gap:26px;margin:22px 0 0}
+.pf-cta-links a{font-size:12px;color:#43371f!important;text-decoration:none}
+.pf-cta-links a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:767px){.pf-cta-panel{padding:40px 22px;border-radius:16px}.pf-contact{padding-top:34px}}
+@media (prefers-reduced-motion:reduce){.pf-site a.pf-cta-button{transition:none}.pf-site a.pf-cta-button:hover{transform:none;box-shadow:none}}
+
+/* Badge sits in the card body (the covers carry their own text in the corners). */
+.pf-project-body>.pf-badge{position:static;display:inline-flex;margin:0 0 12px;background:#161716;border-color:#ffffff2e}
+@media(min-width:1100px){.pf-projects{align-items:stretch}.pf-project{display:flex;flex-direction:column}.pf-project-body{flex:1;display:flex;flex-direction:column}.pf-project details{margin-top:auto}}
+@media(min-width:768px){.pf-projects .pf-project:has(details[open]){display:grid}}
+.pf-project-body>.pf-badge{align-self:flex-start;width:auto}
+@media(max-width:900px){.pf-site .pf-nav .pf-nav-sections{display:none!important}}
+@media(max-width:767px){.pf-site .pf-nav{flex-wrap:wrap;row-gap:0}.pf-site .pf-nav-side{margin-left:auto}.pf-site .pf-nav-side a:not(.pf-nav-cv){font-size:11px}}
+/* Nav spacing fix (2 Dec): roomier section links, centered between logo and right group. */
+.pf-site .pf-nav{gap:32px}
+.pf-site .pf-nav .pf-nav-sections{gap:40px;flex:1;justify-content:center;margin:0 16px}
+.pf-site .pf-nav .pf-nav-sections a{font-size:14px;padding:0 6px;letter-spacing:.2px}
+.pf-site .pf-nav .pf-nav-sections a:hover{color:var(--pf-gold);text-decoration:none}
+.pf-site .pf-nav .pf-nav-side{gap:24px;flex:none}
+.pf-site .pf-nav .pf-nav-side a:not(.pf-nav-cv){font-size:13px}
+@media(max-width:1100px){.pf-site .pf-nav .pf-nav-sections{gap:24px;margin:0 8px}}
+
+/* batch edit Dec 4 */
+.pf-site .pf-hero h1{font-size:clamp(52px,6.2vw,84px)}
+.pf-site .pf-hero .pf-eyebrow{font-size:15px;letter-spacing:2.4px}
+.pf-site .pf-typer{font-size:28px;letter-spacing:.2px;min-height:40px;margin:-6px 0 24px}
+@media(max-width:767px){.pf-site .pf-hero h1{font-size:50px}.pf-site .pf-hero .pf-eyebrow{font-size:12px}.pf-site .pf-typer{font-size:22px;min-height:32px}}
+.pf-site .pf-nav .pf-nav-side{gap:12px}
+.pf-site a.pf-mode-swap,.pf-site a.pf-mode-icon{border:1px solid #4a4d46;border-radius:999px;padding:0 14px;min-height:36px;display:flex;align-items:center;gap:6px;font-size:13px;color:#f6f2e9;text-decoration:none}
+.pf-site a.pf-mode-icon{padding:0;width:36px;justify-content:center}
+.pf-site a.pf-mode-swap:hover,.pf-site a.pf-mode-icon:hover{border-color:var(--pf-gold);color:var(--pf-gold)}
+.pf-site .pf-nav-cv{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none}
+.pf-site .pf-nav-cv::-webkit-details-marker{display:none}
+.pf-cv-menu{position:relative}
+.pf-cv-menu>div{position:absolute;right:0;top:44px;background:#1e201d;border:1px solid #3a3d37;border-radius:8px;padding:6px;display:flex;flex-direction:column;min-width:150px;z-index:5}
+.pf-cv-menu>div a{padding:10px 12px;font-size:13px;text-decoration:none;border-radius:6px}
+.pf-cv-menu>div a:hover{background:#2a2d28;color:var(--pf-gold)}
+
+.pf-site .pf-nav{position:sticky;top:0;z-index:50;background:#161716f2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pf-site .pf-cv-menu{z-index:60}
+
+/* services pipeline */
+.pf-pipe{margin-top:14px}
+.pf-pipe-ends{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#c0a373;margin-bottom:22px}
+.pf-pipe-ends i{flex:1;height:1px;background:linear-gradient(90deg,#c0a37388,#c0a373)}
+.pf-pipe-ends span:last-child{color:var(--pf-gold)}
+.pf-pipe-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative}
+.pf-pipe-step{position:relative;padding-top:34px}
+.pf-pipe-step::before{content:"";position:absolute;top:13px;left:26px;right:-18px;height:1px;background:#c0a37366}
+.pf-pipe-step:last-child::before{right:0;background:linear-gradient(90deg,#c0a37366,transparent)}
+.pf-pipe-dot{position:absolute;top:0;left:0;width:27px;height:27px;border-radius:50%;border:1px solid var(--pf-gold);background:#171916;color:var(--pf-gold);font-size:12px;display:flex;align-items:center;justify-content:center}
+.pf-pipe-card{border:1px solid #44493e;background:#20231e;border-radius:10px;padding:18px;height:100%;box-sizing:border-box;display:flex;flex-direction:column;transition:border-color .25s ease,transform .25s ease}
+.pf-pipe-card:hover{border-color:var(--pf-gold);transform:translateY(-2px)}
+.pf-pipe-bridge .pf-pipe-card{border-color:#c0a37377}
+.pf-pipe-card h3{font-size:17px;line-height:1.3;font-weight:500;color:#f6f2e9;margin:0 0 10px}
+.pf-pipe-card p{font-size:12.5px;line-height:1.75;color:#c1c7b7;margin:0 0 14px}
+.pf-pipe-proof{margin-top:auto}
+.pf-pipe-proof small{display:block;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#b2b9a7;margin-bottom:8px}
+.pf-pipe-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pf-pipe-chip{border:1px solid #51594a;color:#cad0bf;border-radius:4px;padding:4px 9px;font-size:11px;line-height:1.6;text-decoration:none;transition:border-color .2s ease,color .2s ease}
+.pf-pipe-chip:hover,.pf-pipe-chip:focus-visible{border-color:var(--pf-gold);color:var(--pf-gold);outline:none}
+@media(max-width:1023px){.pf-pipe-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.pf-pipe-step:nth-child(2)::before{right:0;background:linear-gradient(90deg,#c0a37366,transparent)}}
+@media(max-width:767px){
+ .pf-pipe-steps{grid-template-columns:1fr;gap:0}
+ .pf-pipe-step{padding:0 0 18px 44px}
+ .pf-pipe-step::before,.pf-pipe-step:last-child::before,.pf-pipe-step:nth-child(2)::before{top:28px;bottom:0;left:13px;right:auto;width:1px;height:auto;background:#c0a37366}
+ .pf-pipe-step:last-child::before{background:linear-gradient(180deg,#c0a37366,transparent)}
+ .pf-pipe-ends{margin-bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){.pf-pipe-card,.pf-pipe-chip{transition:none}.pf-pipe-card:hover{transform:none}}
+
+/* 4 Dec: the pipeline draws itself once when it scrolls into view.
+   Class-based (pf-pipe-armed -> pf-pipe-on -> pf-pipe-done): static and no-JS renders stay fully visible,
+   prefers-reduced-motion never arms it, and the delays are cleared at the end so hover stays instant. */
+.pf-pipe-armed .pf-pipe-ends i{transform:scaleX(0);transform-origin:left center;transition:transform .55s cubic-bezier(.4,0,.2,1)}
+.pf-pipe-armed .pf-pipe-step::before{transform:scaleX(0);transform-origin:left center;transition:transform .34s cubic-bezier(.4,0,.2,1)}
+.pf-pipe-armed .pf-pipe-dot{background:#171916;color:#a08a63;border-color:#c0a37366;box-shadow:0 0 0 0 rgba(232,183,109,0);transition:background .3s ease,color .3s ease,border-color .3s ease,box-shadow .35s ease}
+.pf-pipe-armed .pf-pipe-card{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease,border-color .25s ease}
+.pf-pipe-on .pf-pipe-ends i{transform:scaleX(1)}
+.pf-pipe-on .pf-pipe-step::before{transform:scaleX(1)}
+.pf-pipe-on .pf-pipe-dot{background:var(--pf-gold);color:#171916;border-color:var(--pf-gold);box-shadow:0 0 0 4px rgba(232,183,109,.14)}
+.pf-pipe-on .pf-pipe-card{opacity:1;transform:translateY(0)}
+.pf-pipe-on .pf-pipe-step:nth-child(1) .pf-pipe-dot{transition-delay:.10s}
+.pf-pipe-on .pf-pipe-step:nth-child(1)::before{transition-delay:.16s}
+.pf-pipe-on .pf-pipe-step:nth-child(1) .pf-pipe-card{transition-delay:.26s}
+.pf-pipe-on .pf-pipe-step:nth-child(2) .pf-pipe-dot{transition-delay:.40s}
+.pf-pipe-on .pf-pipe-step:nth-child(2)::before{transition-delay:.46s}
+.pf-pipe-on .pf-pipe-step:nth-child(2) .pf-pipe-card{transition-delay:.56s}
+.pf-pipe-on .pf-pipe-step:nth-child(3) .pf-pipe-dot{transition-delay:.70s}
+.pf-pipe-on .pf-pipe-step:nth-child(3)::before{transition-delay:.76s}
+.pf-pipe-on .pf-pipe-step:nth-child(3) .pf-pipe-card{transition-delay:.86s}
+.pf-pipe-on .pf-pipe-step:nth-child(4) .pf-pipe-dot{transition-delay:1.00s}
+.pf-pipe-on .pf-pipe-step:nth-child(4)::before{transition-delay:1.06s}
+.pf-pipe-on .pf-pipe-step:nth-child(4) .pf-pipe-card{transition-delay:1.16s}
+.pf-pipe-done .pf-pipe-ends i,.pf-pipe-done .pf-pipe-step::before,.pf-pipe-done .pf-pipe-step .pf-pipe-dot,.pf-pipe-done .pf-pipe-step .pf-pipe-card{transition-delay:0s}
+.pf-pipe-done .pf-pipe-step .pf-pipe-dot{background:#171916;color:var(--pf-gold);border-color:var(--pf-gold);box-shadow:0 0 0 0 rgba(232,183,109,0)}
+.pf-pipe-done .pf-pipe-card{transition:border-color .25s ease,transform .25s ease}
+.pf-pipe-done .pf-pipe-card:hover,.pf-pipe-done .pf-pipe-step:has(.pf-pipe-chip:hover) .pf-pipe-card,.pf-pipe-done .pf-pipe-step:has(.pf-pipe-chip:focus-visible) .pf-pipe-card{border-color:var(--pf-gold);transform:translateY(-2px)}
+@media(max-width:767px){
+ .pf-pipe-armed .pf-pipe-step::before{transform:scaleY(0);transform-origin:top center}
+ .pf-pipe-on .pf-pipe-step::before{transform:scaleY(1)}
+}
+@media (prefers-reduced-motion:reduce){
+ .pf-pipe-armed .pf-pipe-ends i,.pf-pipe-armed .pf-pipe-step::before,.pf-pipe-armed .pf-pipe-dot,.pf-pipe-armed .pf-pipe-card{transform:none;opacity:1;transition:none}
+}
+
+/* 4 Dec: email CTA as a real button, bigger gaps between sections, outer frame. */
+.pf-site a.pf-cta-button{border-radius:999px;padding:0 34px;min-height:56px;font-size:16px;gap:12px;justify-content:center;box-shadow:0 6px 18px rgba(23,25,21,.28)}
+.pf-cta-panel .pf-actions{display:flex;justify-content:center}
+.pf-cta-address{font-size:13px;color:#43371f;margin:14px auto 0!important;text-align:center;max-width:none!important;letter-spacing:.2px}
+@media(max-width:767px){.pf-site a.pf-cta-button{width:auto;min-width:200px}.pf-cta-panel{padding:44px 22px 40px}}
+.pf-site .pf-foundation,.pf-site section[aria-labelledby="pf-work"],.pf-site .pf-services,.pf-site .pf-skills,.pf-site .pf-about,.pf-site .pf-background,.pf-site .pf-contact{margin-top:72px}
+@media(max-width:767px){.pf-site .pf-foundation,.pf-site section[aria-labelledby="pf-work"],.pf-site .pf-services,.pf-site .pf-skills,.pf-site .pf-about,.pf-site .pf-background,.pf-site .pf-contact{margin-top:56px}}
+.pf-site .pf-contact{padding-bottom:32px}
+/* Outer frame: the site fills the page edge to edge, same colour as the page behind it. */
+html,body{background:#161716}
+.pf-site{margin:0;border-radius:0}
+
+.pf-site .pf-mode-pill{display:inline-flex;align-items:stretch;border:1px solid #4a4d46;border-radius:999px;overflow:hidden;min-height:36px}
+.pf-site .pf-nav-side a.pf-mode-seg{display:flex;align-items:center;gap:6px;padding:0 14px;min-height:34px;font-size:13px;color:#f6f2e9;text-decoration:none;box-shadow:none}
+.pf-site .pf-nav-side a.pf-mode-seg+a.pf-mode-seg{border-left:1px solid #4a4d46}
+.pf-site .pf-nav-side a.pf-mode-seg:hover{color:var(--pf-gold);background:#ffffff0d;text-decoration:none}
+.pf-site summary.pf-nav-cv{background:var(--pf-gold);color:#171915;border-radius:5px;padding:0 16px;font-weight:600;min-height:40px;font-size:12px}
+.pf-site summary.pf-nav-cv:hover{text-decoration:none;filter:brightness(1.06)}
+@media(max-width:767px){.pf-site .pf-nav-side a.pf-mode-seg{padding:0 9px;font-size:11px;gap:4px;min-height:34px}.pf-site summary.pf-nav-cv{padding:0 10px;min-height:36px}}
+@media(max-width:359px){.pf-site .pf-nav:has(.pf-mode-pill){padding-left:14px;padding-right:14px;gap:8px}.pf-site .pf-nav:has(.pf-mode-pill) .pf-nav-side{gap:6px}.pf-site .pf-nav-side a.pf-mode-seg{padding:0 7px;font-size:10px;gap:3px}.pf-site summary.pf-nav-cv{padding:0 8px;gap:4px;font-size:11px}.pf-site .pf-nav:has(.pf-mode-pill) .pf-mark{font-size:24px}}
